@@ -1,0 +1,62 @@
+Patient: Jane Smith
+Date of Birth: 03/22/1975
+MRN: 987654321
+Date: September 24, 2024
+
+PRESCRIPTION RECORD
+
+Prescribing Physician: Dr. Robert Wilson, MD
+Cardiology Associates
+Phone: (555) 123-4567
+
+CURRENT MEDICATIONS:
+
+1. LISINOPRIL 10mg
+   - Take one tablet by mouth once daily
+   - Quantity: 30 tablets
+   - Refills: 5
+   - Generic substitution permitted
+   - Purpose: Blood pressure control
+
+2. METFORMIN 500mg
+   - Take one tablet by mouth twice daily with meals
+   - Quantity: 60 tablets  
+   - Refills: 3
+   - Generic substitution permitted
+   - Purpose: Diabetes management
+
+3. ATORVASTATIN 20mg
+   - Take one tablet by mouth once daily at bedtime
+   - Quantity: 30 tablets
+   - Refills: 5  
+   - Generic substitution permitted
+   - Purpose: Cholesterol management
+
+4. ASPIRIN 81mg (Low-dose)
+   - Take one tablet by mouth once daily
+   - Quantity: 30 tablets
+   - Refills: 6
+   - Over-the-counter - no prescription required
+   - Purpose: Cardiovascular protection
+
+MEDICATION INSTRUCTIONS:
+- Take medications as prescribed
+- Do not skip doses
+- Contact office if experiencing side effects
+- Blood pressure and glucose monitoring required
+- Lab work needed in 3 months
+
+DRUG ALLERGIES: NKDA (No Known Drug Allergies)
+
+NEXT APPOINTMENT: October 24, 2024 at 10:00 AM
+
+IMPORTANT REMINDERS:
+- Continue low-sodium diet
+- Exercise as tolerated
+- Monitor blood glucose daily
+- Check blood pressure weekly
+- Report any unusual symptoms immediately
+
+Electronically signed by Dr. Robert Wilson, MD
+Date: September 24, 2024
+DEA#: BW1234567

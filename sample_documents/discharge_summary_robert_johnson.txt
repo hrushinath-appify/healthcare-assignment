@@ -1,0 +1,55 @@
+DISCHARGE SUMMARY
+
+Patient: Robert Johnson
+Date of Birth: 07/10/1965  
+MRN: 456789123
+Admission Date: September 20, 2024
+Discharge Date: September 24, 2024
+
+ATTENDING PHYSICIAN: Dr. Lisa Martinez, MD
+CONSULTING PHYSICIANS: Dr. James Park, MD (Cardiology)
+
+ADMISSION DIAGNOSIS: 
+Chest pain, rule out myocardial infarction
+
+FINAL DIAGNOSIS:
+1. Non-ST elevation myocardial infarction (NSTEMI)
+2. Hypertension
+3. Type 2 diabetes mellitus
+
+HOSPITAL COURSE:
+Mr. Johnson is a 59-year-old male who presented to the emergency department with chest pain that started approximately 3 hours prior to arrival. EKG showed ST depressions in leads V4-V6. Initial troponin was elevated at 0.45 ng/mL. Patient was admitted to the cardiac care unit for further management.
+
+Cardiac catheterization performed on September 21, 2024, revealed 70% stenosis in the left anterior descending artery (LAD). A drug-eluting stent was successfully placed with good results. Post-procedure course was uncomplicated.
+
+Blood pressure was well controlled on current medications. Diabetes management was optimized with endocrine consultation.
+
+MEDICATIONS AT DISCHARGE:
+1. Aspirin 81mg daily (continue indefinitely)
+2. Clopidogrel 75mg daily (continue for 12 months minimum)  
+3. Atorvastatin 80mg daily (increased dose)
+4. Metoprolol XL 50mg daily (new medication)
+5. Lisinopril 10mg daily (continue)
+6. Metformin 1000mg twice daily (continue)
+
+DISCHARGE INSTRUCTIONS:
+1. Follow up with primary care physician in 1 week
+2. Follow up with cardiologist in 2 weeks  
+3. Cardiac rehabilitation program enrollment
+4. Continue diabetic diet and glucose monitoring
+5. Take all medications as prescribed
+6. Call 911 for chest pain, shortness of breath, or other cardiac symptoms
+
+ACTIVITY RESTRICTIONS:
+- No heavy lifting >10 lbs for 1 week
+- May return to work in 1 week if desk job
+- No driving for 24 hours
+
+FOLLOW-UP APPOINTMENTS:
+- Primary Care: Dr. Susan Lee, October 1, 2024 at 2:00 PM
+- Cardiology: Dr. James Park, October 8, 2024 at 10:30 AM
+
+DISCHARGE CONDITION: Stable, good
+
+Dictated by: Dr. Lisa Martinez, MD
+Date: September 24, 2024
